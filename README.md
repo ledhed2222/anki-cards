@@ -1,4 +1,4 @@
-# anki-cards
+# kindle_x_anki
 
 Scripts that read a USB-mounted Kindle (read-only) and hand the data to a
 Claude Code session. Card writing, note types and deck charters live in the
@@ -111,7 +111,7 @@ Signals that don't work:
 - **Popular highlights:** they don't mark the end of the book.
 
 Goodreads shelf RSS would give the real status and date
-([#18](https://github.com/ledhed2222/anki-cards/issues/18)).
+([#18](https://github.com/ledhed2222/kindle_x_anki/issues/18)).
 
 ### Caveats
 

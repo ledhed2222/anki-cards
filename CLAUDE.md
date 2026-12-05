@@ -1,4 +1,4 @@
-# anki-cards
+# kindle_x_anki
 
 Read-only Kindle extractors (`kindle_vocab.py`, `reading_stats.py`) whose
 output a Claude Code session acts on. See `README.md`.
