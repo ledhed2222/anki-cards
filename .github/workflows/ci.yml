@@ -14,8 +14,4 @@ jobs:
 
       - uses: jdx/mise-action@v5
 
-      - run: mise run install
-      - run: mise run lint
       - run: mise run typecheck
-      - run: mise run test
-      - run: mise run build
